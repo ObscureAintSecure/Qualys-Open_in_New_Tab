@@ -44,7 +44,9 @@ No. All code is included in the package.
 Does not collect or use any user data. Check none of the data type boxes. Certify all three disclosures (no selling, no unrelated use, no creditworthiness use).
 
 ## Privacy policy URL
-<GitHub URL to PRIVACY.md>
+https://gist.github.com/ObscureAintSecure/32d4eca925fe2ac47aeba41b6baed980
+
+Keep the gist in sync with `PRIVACY.md` when that file changes.
 
 ## Assets needed
 - Store icon 128x128: `icons/icon128.png`
