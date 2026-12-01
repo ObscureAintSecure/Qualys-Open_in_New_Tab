@@ -18,4 +18,4 @@ Permissions:
 
 This extension is not affiliated with, endorsed by, or sponsored by Qualys, Inc.
 
-Questions: open an issue on the project's GitHub repository.
+Questions: open an issue at https://github.com/ObscureAintSecure/Qualys-Open_in_New_Tab
