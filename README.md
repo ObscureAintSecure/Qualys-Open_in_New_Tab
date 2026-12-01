@@ -47,7 +47,7 @@ Runs on the Qualys platform domains: `qualysguard.qualys.com`, `qualysguard.qual
 
 ## Packaging
 
-`./package.ps1` builds `dist/open-in-new-tab-for-qualys-<version>.zip` with only the runtime files, ready for the Chrome Web Store.
+`./package.ps1` builds `..\qualys-new-tab-dist\open-in-new-tab-for-qualys-v<version>.zip` with only the runtime files, ready for the Chrome Web Store. Bump `version` in `manifest.json` before each store upload.
 
 ## Privacy
 
