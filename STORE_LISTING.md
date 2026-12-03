@@ -20,11 +20,18 @@ This extension does that for you:
 - Middle-click works too
 - Or right-click and choose "Open in new tab (Qualys)"
 
-Your original tab stays where it is. The new tab loads the same page and clicks the item for you, so it can take a few seconds on a heavy dashboard.
+Your original tab stays where it is. The new tab loads the same page and clicks the item for you, so it can take 10 to 15 seconds on a heavy dashboard.
+
+Works with:
+- Count and table widgets
+- Doughnut and bar chart segments
+- Widgets further down the dashboard (the new tab scrolls to them automatically)
 
 Regular links that already support new tabs are left alone.
 
-Tested on the VMDR dashboard. Other Qualys modules may work if their links behave the same way.
+Some chart elements show a pointer cursor but aren't links. For those, the new tab just stays on the dashboard.
+
+Tested on VMDR dashboards. Other Qualys modules may work if their links behave the same way.
 
 Not affiliated with, endorsed by, or sponsored by Qualys, Inc. Qualys is a trademark of Qualys, Inc.
 
