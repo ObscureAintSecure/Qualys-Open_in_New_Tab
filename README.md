@@ -31,9 +31,10 @@ Qualys widgets are React `div`/`span` elements whose click handler routes in-app
 So the extension automates "duplicate tab, then click":
 
 - `content.js` catches Ctrl/middle-click in a window capture listener, which runs before React's root listener, and stops the event. The app never sees it.
-- It records where the element is: its child-index path from `<body>`, plus its tag/class signature and position among same-signature elements as a fallback.
+- It records where the element is: its child-index path from `<body>`, plus its tag/class signature (hover/selection state classes dropped) and position among same-signature elements as a fallback. It also records where inside the element you clicked and the dashboard's scroll position.
 - `background.js` opens a new tab at the current URL and remembers the locator for that tab.
-- When the new tab's `content.js` loads, it asks for its locator, waits up to 30s for the element to render, and clicks it.
+- When the new tab's `content.js` loads, it asks for its locator, restores the scroll position so lazy-loaded widgets below the fold render, waits (up to 30s) for the element to appear and stop moving, and clicks it.
+- HTML widgets get a plain click. Chart shapes (Highcharts doughnut slices, bars) are SVG and pick the clicked point from hover state, so they get a full mouse sequence (over, move, down, up, click) at the same spot you clicked.
 
 ## Supported platforms
 
