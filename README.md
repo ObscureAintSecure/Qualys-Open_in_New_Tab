@@ -38,7 +38,7 @@ So the extension automates "duplicate tab, then click":
 
 ## Supported platforms
 
-Runs on the Qualys platform domains: `qualysguard.qualys.com`, `qualysguard.qualys.eu`, and `*.apps.qualys.{com,eu,in,ca,ae,co.uk,com.au}` / `*.apps.qualysksa.com`. Tested on US3 VMDR.
+Runs on the Qualys platform domains: `qualysguard.qualys.com`, `qualysguard.qualys.eu`, `qualysguard.gov1.qualys.us`, and `*.apps.qualys.{com,eu,it,in,ca,ae,co.uk,com.au}` / `*.apps.qualysksa.com`. Tested on US3 VMDR.
 
 ## Limits
 

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Open in New Tab for Qualys",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Ctrl+click, middle-click, or right-click to open Qualys dashboard links in a new tab. Not affiliated with Qualys.",
   "icons": {
     "16": "icons/icon16.png",
@@ -24,7 +24,9 @@
         "https://*.apps.qualys.ae/*",
         "https://*.apps.qualys.co.uk/*",
         "https://*.apps.qualys.com.au/*",
-        "https://*.apps.qualysksa.com/*"
+        "https://*.apps.qualysksa.com/*",
+        "https://*.apps.qualys.it/*",
+        "https://qualysguard.gov1.qualys.us/*"
       ],
       "js": ["content.js"],
       "run_at": "document_idle"
